@@ -20,7 +20,10 @@ function App() {
 
     selectedCourses.push(course);
     setSelectedCourses(selectedCourses);
-    return selectedCourses;
+  }
+
+  function handleRemoveCourse(courseId) {
+    // this function would be able to remove a course when the remove button is pressed for a specific course, if implemented.
   }
 
   return (
@@ -32,6 +35,9 @@ function App() {
 
       <hr />
       {/* TICKET 2: Render your ScheduleSummary component below this line */}
+      {/* 
+        App.jsx should pull the information in ScheduleSummary.jsx here in order to display the html as requested
+      */}
     </main>
   );
 }
