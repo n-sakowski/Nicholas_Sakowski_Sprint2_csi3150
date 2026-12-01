@@ -24,6 +24,7 @@ function App() {
 
   function handleRemoveCourse(courseId) {
     // this function would be able to remove a course when the remove button is pressed for a specific course, if implemented.
+    // using .filter is highly important to make this functional
   }
 
   return (
